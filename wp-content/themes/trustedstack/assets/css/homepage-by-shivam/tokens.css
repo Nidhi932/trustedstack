@@ -1,0 +1,67 @@
+.homepage-by-shivam {
+  --hbs-blue: #2248d0;
+  --hbs-blue-dark: #0c2c9a;
+  --hbs-navy: #09143d;
+  --hbs-cyan: #00ffff;
+  --hbs-text: #010101;
+  --hbs-text-muted: #3e3e3e;
+  --hbs-white: #ffffff;
+  --hbs-radius-lg: 18px;
+  --hbs-radius-md: 12px;
+  --hbs-container: 1200px;
+  --hbs-gutter: 120px;
+}
+
+body.page-template-home-by-shivam .footer {
+  display: none !important;
+}
+
+body.homepage-by-shivam-view .main {
+  background: var(--hbs-white);
+}
+
+.hbs-eyebrow {
+  color: var(--hbs-blue);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0 0 16px;
+}
+
+.hbs-eyebrow--light {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.hbs-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hbs-btn--primary {
+  background: var(--hbs-white);
+  color: var(--hbs-text);
+  padding: 16px 28px;
+  min-height: 56px;
+}
+
+.hbs-btn--secondary {
+  background: transparent;
+  color: var(--hbs-blue);
+  border: 1px solid var(--hbs-blue);
+  padding: 14px 24px;
+  min-height: 48px;
+}
+
+.hbs-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(34, 72, 208, 0.18);
+}

@@ -1,0 +1,154 @@
+{
+    "key": "group_68d8f2a0b4c10",
+    "title": "Careers Job Openings",
+    "fields": [
+        {
+            "key": "field_68d8f2a0b4c11",
+            "label": "Job Openings",
+            "name": "job_openings",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add jobs for the Careers table. Search and pagination use this list.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "pagination": 0,
+            "min": 0,
+            "max": 0,
+            "collapsed": "field_68d8f2a0b4c12",
+            "button_label": "Add job",
+            "rows_per_page": 20,
+            "sub_fields": [
+                {
+                    "key": "field_68d8f2a0b4c12",
+                    "label": "Title",
+                    "name": "job_title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "25",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "UX Designer",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_68d8f2a0b4c11"
+                },
+                {
+                    "key": "field_68d8f2a0b4c13",
+                    "label": "Department",
+                    "name": "department",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "18",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "Design",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_68d8f2a0b4c11"
+                },
+                {
+                    "key": "field_68d8f2a0b4c14",
+                    "label": "Work type",
+                    "name": "work_type",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "18",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "Full Time",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_68d8f2a0b4c11"
+                },
+                {
+                    "key": "field_68d8f2a0b4c15",
+                    "label": "Location",
+                    "name": "location",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "20",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "United States",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_68d8f2a0b4c11"
+                },
+                {
+                    "key": "field_68d8f2a0b4c16",
+                    "label": "Date posted",
+                    "name": "date_posted",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Shown as-is (for example: 20 days ago).",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "19",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "20 days ago",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_68d8f2a0b4c11"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/careers.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1759070000
+}

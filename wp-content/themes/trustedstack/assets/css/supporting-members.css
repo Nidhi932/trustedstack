@@ -1,0 +1,24 @@
+.component-supporting-members .text-supporting-members {
+    color: #D6DDF4;
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 12px;
+    letter-spacing: 0.6px;
+}
+
+.component-supporting-members .logos-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.component-supporting-members .logos-wrapper .iab-logo {
+    width: 98px;
+    height: 54px;
+}
+
+@media screen and (max-width: 768px) {
+    .component-supporting-members .logos-wrapper .iab-logo{
+        width: 87px;
+        height: 48px;
+    }
+}

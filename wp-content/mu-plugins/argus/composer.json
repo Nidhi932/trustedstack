@@ -1,0 +1,15 @@
+{
+    "name": "teampe/argus",
+    "autoload": {
+        "psr-4": {
+            "TeamPE\\Argus\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Hitesh Ingale",
+            "email": "hitesh.i@media.net"
+        }
+    ],
+    "require": {}
+}

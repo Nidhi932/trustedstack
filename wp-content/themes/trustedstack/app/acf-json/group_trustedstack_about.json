@@ -1,0 +1,420 @@
+{
+    "key": "group_trustedstack_about",
+    "title": "About Us",
+    "fields": [
+        {
+            "name": "about_hero",
+            "label": "Hero",
+            "type": "group",
+            "required": 0,
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "name": "eyebrow",
+                    "label": "Eyebrow",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_hero_eyebrow"
+                },
+                {
+                    "name": "heading",
+                    "label": "Heading",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_hero_heading"
+                },
+                {
+                    "name": "image",
+                    "label": "Image",
+                    "type": "image",
+                    "required": 0,
+                    "return_format": "url",
+                    "preview_size": "thumbnail",
+                    "library": "all",
+                    "key": "field_ts_about_hero_image"
+                },
+                {
+                    "name": "image_alt",
+                    "label": "Image description",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_hero_image_alt"
+                }
+            ],
+            "key": "field_ts_about_hero"
+        },
+        {
+            "name": "about_our_mission",
+            "label": "Our Mission",
+            "type": "group",
+            "required": 0,
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "name": "title",
+                    "label": "Title",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_our_mission_title"
+                },
+                {
+                    "name": "subtitle",
+                    "label": "Subtitle",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_our_mission_subtitle"
+                },
+                {
+                    "name": "paragraphs",
+                    "label": "Paragraph",
+                    "type": "repeater",
+                    "required": 0,
+                    "layout": "block",
+                    "min": 0,
+                    "max": 0,
+                    "button_label": "Add Paragraph",
+                    "sub_fields": [
+                        {
+                            "name": "text",
+                            "label": "Text",
+                            "type": "textarea",
+                            "required": 0,
+                            "new_lines": "",
+                            "key": "field_ts_about_our_mission_paragraphs_text"
+                        }
+                    ],
+                    "key": "field_ts_about_our_mission_paragraphs"
+                }
+            ],
+            "key": "field_ts_about_our_mission"
+        },
+        {
+            "name": "about_our_experts",
+            "label": "Our Experts",
+            "type": "group",
+            "required": 0,
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "name": "title",
+                    "label": "Title",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_our_experts_title"
+                },
+                {
+                    "name": "paragraphs",
+                    "label": "Paragraph",
+                    "type": "repeater",
+                    "required": 0,
+                    "layout": "block",
+                    "min": 0,
+                    "max": 0,
+                    "button_label": "Add Paragraph",
+                    "sub_fields": [
+                        {
+                            "name": "text",
+                            "label": "Text",
+                            "type": "textarea",
+                            "required": 0,
+                            "new_lines": "",
+                            "key": "field_ts_about_our_experts_paragraphs_text"
+                        }
+                    ],
+                    "key": "field_ts_about_our_experts_paragraphs"
+                }
+            ],
+            "key": "field_ts_about_our_experts"
+        },
+        {
+            "name": "about_editorial_policies",
+            "label": "Editorial Policies",
+            "type": "group",
+            "required": 0,
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "name": "title",
+                    "label": "Title",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_editorial_policies_title"
+                },
+                {
+                    "name": "paragraphs",
+                    "label": "Paragraph",
+                    "type": "repeater",
+                    "required": 0,
+                    "layout": "block",
+                    "min": 0,
+                    "max": 0,
+                    "button_label": "Add Paragraph",
+                    "sub_fields": [
+                        {
+                            "name": "text",
+                            "label": "Text",
+                            "type": "textarea",
+                            "required": 0,
+                            "new_lines": "",
+                            "key": "field_ts_about_editorial_policies_paragraphs_text"
+                        }
+                    ],
+                    "key": "field_ts_about_editorial_policies_paragraphs"
+                }
+            ],
+            "key": "field_ts_about_editorial_policies"
+        },
+        {
+            "name": "about_our_business",
+            "label": "Our Business",
+            "type": "group",
+            "required": 0,
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "name": "title",
+                    "label": "Title",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_our_business_title"
+                },
+                {
+                    "name": "paragraphs",
+                    "label": "Paragraph",
+                    "type": "repeater",
+                    "required": 0,
+                    "layout": "block",
+                    "min": 0,
+                    "max": 0,
+                    "button_label": "Add Paragraph",
+                    "sub_fields": [
+                        {
+                            "name": "text",
+                            "label": "Text",
+                            "type": "textarea",
+                            "required": 0,
+                            "new_lines": "",
+                            "key": "field_ts_about_our_business_paragraphs_text"
+                        }
+                    ],
+                    "key": "field_ts_about_our_business_paragraphs"
+                },
+                {
+                    "name": "link_text",
+                    "label": "Disclosure link text",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_our_business_link_text"
+                },
+                {
+                    "name": "link_url",
+                    "label": "Disclosure link",
+                    "type": "text",
+                    "required": 0,
+                    "instructions": "An https:// URL or a section anchor such as #contact-us.",
+                    "key": "field_ts_about_our_business_link_url"
+                }
+            ],
+            "key": "field_ts_about_our_business"
+        },
+        {
+            "name": "about_team",
+            "label": "Editorial Team",
+            "type": "group",
+            "required": 0,
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "name": "title",
+                    "label": "Title",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_team_title"
+                },
+                {
+                    "name": "tabs",
+                    "label": "Category",
+                    "type": "repeater",
+                    "required": 0,
+                    "layout": "block",
+                    "min": 0,
+                    "max": 0,
+                    "button_label": "Add Category",
+                    "sub_fields": [
+                        {
+                            "name": "label",
+                            "label": "Category label",
+                            "type": "text",
+                            "required": 1,
+                            "key": "field_ts_about_team_tabs_label"
+                        },
+                        {
+                            "name": "members",
+                            "label": "Member",
+                            "type": "repeater",
+                            "required": 0,
+                            "layout": "block",
+                            "min": 0,
+                            "max": 0,
+                            "button_label": "Add Member",
+                            "sub_fields": [
+                                {
+                                    "name": "name",
+                                    "label": "Name",
+                                    "type": "text",
+                                    "required": 1,
+                                    "key": "field_ts_about_team_tabs_members_name"
+                                },
+                                {
+                                    "name": "role",
+                                    "label": "Role",
+                                    "type": "text",
+                                    "required": 0,
+                                    "key": "field_ts_about_team_tabs_members_role"
+                                },
+                                {
+                                    "name": "bio",
+                                    "label": "Biography",
+                                    "type": "textarea",
+                                    "required": 0,
+                                    "new_lines": "",
+                                    "key": "field_ts_about_team_tabs_members_bio"
+                                },
+                                {
+                                    "name": "image",
+                                    "label": "Portrait",
+                                    "type": "image",
+                                    "required": 0,
+                                    "return_format": "url",
+                                    "preview_size": "thumbnail",
+                                    "library": "all",
+                                    "key": "field_ts_about_team_tabs_members_image"
+                                }
+                            ],
+                            "key": "field_ts_about_team_tabs_members"
+                        }
+                    ],
+                    "key": "field_ts_about_team_tabs"
+                }
+            ],
+            "key": "field_ts_about_team"
+        },
+        {
+            "name": "about_testimonial",
+            "label": "Testimonial",
+            "type": "group",
+            "required": 0,
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "name": "quote",
+                    "label": "Quote",
+                    "type": "textarea",
+                    "required": 0,
+                    "new_lines": "",
+                    "key": "field_ts_about_testimonial_quote"
+                },
+                {
+                    "name": "author",
+                    "label": "Author",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_testimonial_author"
+                },
+                {
+                    "name": "role",
+                    "label": "Role",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_testimonial_role"
+                },
+                {
+                    "name": "image",
+                    "label": "Portrait",
+                    "type": "image",
+                    "required": 0,
+                    "return_format": "url",
+                    "preview_size": "thumbnail",
+                    "library": "all",
+                    "key": "field_ts_about_testimonial_image"
+                }
+            ],
+            "key": "field_ts_about_testimonial"
+        },
+        {
+            "name": "about_contact",
+            "label": "Contact",
+            "type": "group",
+            "required": 0,
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "name": "title",
+                    "label": "Title",
+                    "type": "text",
+                    "required": 0,
+                    "key": "field_ts_about_contact_title"
+                },
+                {
+                    "name": "columns",
+                    "label": "Contact column",
+                    "type": "repeater",
+                    "required": 0,
+                    "layout": "block",
+                    "min": 0,
+                    "max": 0,
+                    "button_label": "Add Contact column",
+                    "sub_fields": [
+                        {
+                            "name": "title",
+                            "label": "Title",
+                            "type": "text",
+                            "required": 0,
+                            "key": "field_ts_about_contact_columns_title"
+                        },
+                        {
+                            "name": "emails",
+                            "label": "Email",
+                            "type": "repeater",
+                            "required": 0,
+                            "layout": "block",
+                            "min": 0,
+                            "max": 0,
+                            "button_label": "Add Email",
+                            "sub_fields": [
+                                {
+                                    "name": "email",
+                                    "label": "Email address",
+                                    "type": "email",
+                                    "required": 0,
+                                    "key": "field_ts_about_contact_columns_emails_email"
+                                }
+                            ],
+                            "key": "field_ts_about_contact_columns_emails"
+                        }
+                    ],
+                    "key": "field_ts_about_contact_columns"
+                }
+            ],
+            "key": "field_ts_about_contact"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/page-about.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "description": "About Us page content. Blank section titles hide their sections.",
+    "show_in_rest": 0,
+    "modified": 1790762958
+}

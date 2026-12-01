@@ -1,0 +1,60 @@
+image: pagely/pagely-vps-deploy:1
+
+deploy_staging:
+  environment:
+    name: staging
+  stage: deploy
+  variables:
+    PAGELY_DEPLOY_DEST: "/httpdocs"
+    PAGELY_WORKING_DIR: "/builds/$CI_PROJECT_PATH"
+    PAGELY_APP_ID: "43919"
+    PAGELY_INTEGRATION_ID: "abBKmcFzmMXBK9dRFcYfkG"
+    PAGELY_INTEGRATION_SECRET: $PAGELY_INTEGRATION_SECRET_STAGING
+  script:
+    - echo "Deploying $CI_PROJECT_NAME to Pagely app $PAGELY_APP_ID"
+  only:
+    - staging
+  tags:
+    - trustedstack
+
+deploy_production:
+  environment:
+    name: production
+  stage: deploy
+  variables:
+    PAGELY_DEPLOY_DEST: "/httpdocs"
+    PAGELY_WORKING_DIR: "/builds/$CI_PROJECT_PATH"
+    PAGELY_APP_ID: "43945"
+    PAGELY_INTEGRATION_ID: "8ti6MedzNQ39XcEciwEsjf"
+    PAGELY_INTEGRATION_SECRET: $PAGELY_INTEGRATION_SECRET_MASTER
+  script:
+    - echo "Deploying $CI_PROJECT_NAME to Pagely app $PAGELY_APP_ID"
+  only:
+    - master
+  when: manual
+  tags:
+    - trustedstack
+
+sonarqube-check:
+  variables:
+    SONAR_USER_HOME: "${CI_PROJECT_DIR}/.sonar"  # Defines the location of the analysis task cache
+    GIT_DEPTH: "0"  # Tells git to fetch all the branches of the project, required by the analysis task
+  cache:
+    key: "${CI_JOB_NAME}"
+    paths:
+      - .sonar/cache
+  script:
+    - $SONAR_SCANNER_SCRIPT_LOCATION --gitlab-url $TREE_MN_HOST_URL --project-id $TREE_MN_PROJECT_ID --mr-iid $CI_MERGE_REQUEST_IID --access-token $TREE_MN_PROJECT_ACCESS_TOKEN --sonar-prefix $SONAR_PROJECT_KEY_PREFIX --commit-sha $CI_COMMIT_SHORT_SHA --sonar-token $SONAR_TOKEN --sonar-url $SONAR_HOST_URL --ci-project-dir $CI_PROJECT_DIR
+  allow_failure: true
+  rules:
+    - if: $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == $SONAR_SCAN_MR_DESTINATION && $CI_PIPELINE_SOURCE == 'merge_request_event'
+  tags:
+    - trustedstack.com-code-analyzers
+
+dependency-scanner:
+  script:
+    - $OSV_SCANNER_SCRIPT_LOCATION -MEDIUM "runner" -PROJECT "trustedstack" -CI_PROJECT_DIR $CI_PROJECT_DIR -CI_MERGE_REQUEST_IID $CI_MERGE_REQUEST_IID
+  rules:
+    - if: $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == $OSV_SCANNER_MR_DESTINATION && $CI_PIPELINE_SOURCE == 'merge_request_event'
+  tags:
+    - trustedstack.com-code-analyzers

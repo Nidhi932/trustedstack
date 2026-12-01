@@ -1,0 +1,22 @@
+{
+    "name": "jai.s/json-files-editor",
+    "description": "A Plugin to create and edit JSON files.",
+    "type": "project",
+    "autoload": {
+        "files": [
+            "src/core_functions.php"
+        ],
+        "psr-4": {
+            "PE\\FileEditor\\": [
+                "src/"
+              ]
+        }
+    },
+    "authors": [
+        {
+            "name": "jai.s",
+            "email": "jai.s@media.net"
+        }
+    ],
+    "require": {}
+}

@@ -1,0 +1,369 @@
+{
+    "key": "group_hbs_figma_v1",
+    "title": "Homepage Figma V1 (Shivam)",
+    "fields": [
+        {
+            "key": "field_hbs_banner_group",
+            "label": "Banner",
+            "name": "hbs_banner",
+            "type": "group",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_hbs_banner_heading",
+                    "label": "Heading",
+                    "name": "heading",
+                    "type": "textarea",
+                    "rows": 3,
+                    "new_lines": ""
+                },
+                {
+                    "key": "field_hbs_banner_subtext",
+                    "label": "Subtext",
+                    "name": "subtext",
+                    "type": "textarea",
+                    "rows": 3,
+                    "new_lines": ""
+                },
+                {
+                    "key": "field_hbs_banner_cta_label",
+                    "label": "CTA Label",
+                    "name": "cta_label",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_banner_cta_url",
+                    "label": "CTA URL",
+                    "name": "cta_url",
+                    "type": "text",
+                    "instructions": "Use #hbs-about for on-page anchor or a path like /about-trustedstack"
+                },
+                {
+                    "key": "field_hbs_banner_image",
+                    "label": "Hero Image",
+                    "name": "image",
+                    "type": "image",
+                    "return_format": "url",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_hbs_banner_image_alt",
+                    "label": "Hero Image Alt",
+                    "name": "image_alt",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_hbs_about_group",
+            "label": "About",
+            "name": "hbs_about",
+            "type": "group",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_hbs_about_eyebrow",
+                    "label": "Eyebrow",
+                    "name": "eyebrow",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_about_heading",
+                    "label": "Heading",
+                    "name": "heading",
+                    "type": "textarea",
+                    "rows": 3,
+                    "new_lines": ""
+                },
+                {
+                    "key": "field_hbs_about_body",
+                    "label": "Body",
+                    "name": "body",
+                    "type": "textarea",
+                    "rows": 4,
+                    "new_lines": ""
+                },
+                {
+                    "key": "field_hbs_about_cta_label",
+                    "label": "CTA Label",
+                    "name": "cta_label",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_about_cta_url",
+                    "label": "CTA URL",
+                    "name": "cta_url",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_about_image",
+                    "label": "Dashboard Image",
+                    "name": "image",
+                    "type": "image",
+                    "return_format": "url",
+                    "preview_size": "medium",
+                    "library": "all"
+                },
+                {
+                    "key": "field_hbs_about_image_overlay",
+                    "label": "Overlay Image",
+                    "name": "image_overlay",
+                    "type": "image",
+                    "return_format": "url",
+                    "preview_size": "medium",
+                    "library": "all"
+                }
+            ]
+        },
+        {
+            "key": "field_hbs_partners_group",
+            "label": "Partners",
+            "name": "hbs_partners",
+            "type": "group",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_hbs_partners_eyebrow",
+                    "label": "Eyebrow",
+                    "name": "eyebrow",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_partners_heading",
+                    "label": "Heading",
+                    "name": "heading",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_partners_body",
+                    "label": "Body",
+                    "name": "body",
+                    "type": "textarea",
+                    "rows": 4,
+                    "new_lines": ""
+                },
+                {
+                    "key": "field_hbs_partners_cta_label",
+                    "label": "CTA Label",
+                    "name": "cta_label",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_partners_cta_url",
+                    "label": "CTA URL",
+                    "name": "cta_url",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_partners_logos",
+                    "label": "Logos",
+                    "name": "logos",
+                    "type": "repeater",
+                    "layout": "table",
+                    "button_label": "Add Logo",
+                    "sub_fields": [
+                        {
+                            "key": "field_hbs_partners_logo_image",
+                            "label": "Logo",
+                            "name": "src",
+                            "type": "image",
+                            "return_format": "url",
+                            "preview_size": "thumbnail",
+                            "library": "all",
+                            "parent_repeater": "field_hbs_partners_logos"
+                        },
+                        {
+                            "key": "field_hbs_partners_logo_alt",
+                            "label": "Alt Text",
+                            "name": "alt",
+                            "type": "text",
+                            "parent_repeater": "field_hbs_partners_logos"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_hbs_testimonials_group",
+            "label": "Testimonials",
+            "name": "hbs_testimonials",
+            "type": "group",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_hbs_testimonials_eyebrow",
+                    "label": "Eyebrow",
+                    "name": "eyebrow",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_testimonials_heading",
+                    "label": "Heading",
+                    "name": "heading",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_testimonials_items",
+                    "label": "Items",
+                    "name": "items",
+                    "type": "repeater",
+                    "layout": "block",
+                    "button_label": "Add Testimonial",
+                    "sub_fields": [
+                        {
+                            "key": "field_hbs_testimonial_quote",
+                            "label": "Quote",
+                            "name": "quote",
+                            "type": "textarea",
+                            "rows": 4,
+                            "new_lines": "",
+                            "parent_repeater": "field_hbs_testimonials_items"
+                        },
+                        {
+                            "key": "field_hbs_testimonial_name",
+                            "label": "Name",
+                            "name": "name",
+                            "type": "text",
+                            "parent_repeater": "field_hbs_testimonials_items"
+                        },
+                        {
+                            "key": "field_hbs_testimonial_role",
+                            "label": "Role",
+                            "name": "role",
+                            "type": "text",
+                            "parent_repeater": "field_hbs_testimonials_items"
+                        },
+                        {
+                            "key": "field_hbs_testimonial_avatar",
+                            "label": "Avatar",
+                            "name": "avatar",
+                            "type": "image",
+                            "return_format": "url",
+                            "preview_size": "thumbnail",
+                            "library": "all",
+                            "parent_repeater": "field_hbs_testimonials_items"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_hbs_contact_group",
+            "label": "Contact",
+            "name": "hbs_contact",
+            "type": "group",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_hbs_contact_eyebrow",
+                    "label": "Eyebrow",
+                    "name": "eyebrow",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_contact_heading",
+                    "label": "Heading",
+                    "name": "heading",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_contact_form_title",
+                    "label": "Form Title",
+                    "name": "form_title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_contact_rsvp_form_id",
+                    "label": "RSVP Form ID (fallback)",
+                    "name": "rsvp_form_id",
+                    "type": "text",
+                    "instructions": "Numeric RSVP form post ID only (e.g. 8381). Used when the page body has no [signupform] shortcode. A pasted shortcode is accepted and the ID is extracted automatically."
+                },
+                {
+                    "key": "field_hbs_contact_address",
+                    "label": "Address",
+                    "name": "address",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_contact_phone",
+                    "label": "Phone",
+                    "name": "phone",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_contact_email",
+                    "label": "Email",
+                    "name": "email",
+                    "type": "text"
+                },
+                {
+                    "key": "field_hbs_contact_lines",
+                    "label": "Contact Lines (optional override)",
+                    "name": "contact_lines",
+                    "type": "repeater",
+                    "layout": "table",
+                    "button_label": "Add Line",
+                    "instructions": "If added, replaces address/phone/email list.",
+                    "sub_fields": [
+                        {
+                            "key": "field_hbs_contact_line_icon",
+                            "label": "Icon",
+                            "name": "icon",
+                            "type": "select",
+                            "choices": {
+                                "map": "Map",
+                                "phone": "Phone",
+                                "mail": "Mail"
+                            },
+                            "default_value": "map",
+                            "parent_repeater": "field_hbs_contact_lines"
+                        },
+                        {
+                            "key": "field_hbs_contact_line_value",
+                            "label": "Value",
+                            "name": "value",
+                            "type": "text",
+                            "parent_repeater": "field_hbs_contact_lines"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_hbs_footer_group",
+            "label": "Footer",
+            "name": "hbs_footer",
+            "type": "group",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_hbs_footer_copyright",
+                    "label": "Copyright",
+                    "name": "copyright",
+                    "type": "text"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/home-by-shivam.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Content for the Figma V1 homepage preview template.",
+    "show_in_rest": 0,
+    "modified": 1759484400
+}

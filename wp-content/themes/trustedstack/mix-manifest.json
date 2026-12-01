@@ -1,0 +1,16 @@
+{
+    "/assets/dist/css/base.css": "/assets/dist/css/base.css",
+    "/assets/dist/css/header/header-common.css": "/assets/dist/css/header/header-common.css",
+    "/assets/dist/css/footer/footer-common.css": "/assets/dist/css/footer/footer-common.css",
+    "/assets/dist/css/supporting-members.css": "/assets/dist/css/supporting-members.css",
+    "/assets/dist/css/home/home-critical.css": "/assets/dist/css/home/home-critical.css",
+    "/assets/dist/css/home/home.css": "/assets/dist/css/home/home.css",
+    "/assets/dist/css/wysiwyg-content.css": "/assets/dist/css/wysiwyg-content.css",
+    "/assets/dist/css/thank-you/thank-you-critical.css": "/assets/dist/css/thank-you/thank-you-critical.css",
+    "/assets/dist/css/form/form-critical.css": "/assets/dist/css/form/form-critical.css",
+    "/assets/dist/css/generic/animation.css": "/assets/dist/css/generic/animation.css",
+    "/assets/dist/js/form.js": "/assets/dist/js/form.js",
+    "/assets/dist/js/app.js": "/assets/dist/js/app.js",
+    "/assets/dist/js/animation.js": "/assets/dist/js/animation.js",
+    "/assets/dist/js/scroll-to-top.js": "/assets/dist/js/scroll-to-top.js"
+}

@@ -1,0 +1,288 @@
+.container {
+    padding: 25px;
+    margin: 20px 20px 0 0;
+    /* max-width: 100%; */
+    background-color: #fff;
+    box-shadow: 5px 5px 20px #dbdbdb;
+    border-radius: 10px;
+}
+.container h2{
+    margin: 0 0 25px 0;
+    font-size: 25px;
+    font-weight: 700;
+}
+.header-wrap{display: flex;justify-content: space-between;align-items: center;margin: 0 0 25px 0;position: relative;}
+.header-wrap h2{margin-bottom: 0;}
+.header-wrap button.rollback-btn{
+    border: 2px solid #2e7cc7;
+    background: white;
+    color: #2e7cc7;   
+    padding: 7px 15px;
+    font-weight: 500;
+    border-radius: 5px;
+    transition: 0.2s ease all;
+    cursor: pointer;
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+.header-wrap button.rollback-btn svg{margin: 0 0 -1px 4px;}
+.header-wrap button.rollback-btn:disabled{
+    opacity: 0.2;
+    cursor: not-allowed;
+}
+.header-wrap button.rollback-btn:hover:enabled{
+    background: #2e7cc7;
+    color: white;
+}
+.header-wrap button.rollback-btn:hover:enabled svg g{fill: #fff;}
+.header-wrap .note{
+    display: none;
+    position: absolute;
+    font-size: 12px;
+    padding: 10px;
+    background: #fff;
+    border-radius: 10px;
+    top: 45px;
+    width: 195px;
+    right: -20px;
+    text-align: left;
+    box-shadow: 0 0 10px 5px #0000001a;}
+.header-wrap .note::after{content: "";
+    display: block;
+    right: 60px;
+    position: absolute;
+    top: -8px;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 8px solid #fff;
+    height: 0;
+    width: 0;
+}
+.header-wrap button.rollback-btn:enabled:hover + .note{display: block;}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+form .input-cont{
+    display: flex;
+    flex-direction: column;
+}
+form .input-cont select:disabled{
+    opacity: .2;
+    cursor: not-allowed;
+}
+form .input-cont label{
+    font-weight: 500;
+    cursor: default;
+    color: slategray;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+form .input-cont label span.required-asterisk{
+    color: red;
+    margin-right: 5px;
+}
+form .input-cont.checkbox-cont{
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+form .input-cont.checkbox-cont label, input[type='checkbox']{
+    margin: 0;
+}
+form .input-cont select, textarea, input[type='text'] {
+    font-weight: 500;
+    border-radius: 5px !important;
+    max-width: 100%;
+    font-size: 1rem;
+    border: 2px solid gray !important;
+}
+form .input-cont textarea {
+    resize: none;
+    min-height: 40vh;
+    width: 100%;
+    max-height: 50vh;
+    padding: 5px 8px;
+}
+form .input-cont .textarea-wrapper label.last-modified-label{
+    display: block;margin: 5px 0 0 0; font-weight: 400;
+}
+form .input-cont select option {
+    padding: 10px;
+}
+form .input-cont .button-cont{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    align-self: flex-end;
+}
+form .input-cont .button-cont #submit-btn, button.prettify-btn{
+    padding: 10px 25px;
+    background: #2271b1;
+    border: 2px solid #2271b1;
+    font-weight: 500;
+    color: white;
+    border-radius: 5px;
+    transition: 0.2s ease all;
+    cursor: pointer;
+    text-align: center;
+}
+form .input-cont #submit-btn:disabled{
+    opacity: 0.2;
+    cursor: not-allowed;
+}
+form .input-cont #submit-btn:hover:enabled{
+    transform: scale(0.99);
+}
+form .input-cont .button-cont button.prettify-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    border: 2px solid #2e7cc7;
+    background: white;
+    color: #2e7cc7;
+}
+form .input-cont .button-cont button.prettify-btn svg{
+    fill: #2271b1;
+    height: 14px;
+    transform: translateY(1px);
+}
+form .input-cont .button-cont button.prettify-btn:hover{
+    background: #2e7cc7;
+    color: white;
+}
+form .input-cont .button-cont button.prettify-btn:hover svg{
+    fill: white;
+}
+form .input-cont .label-cont{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+}
+form .input-cont .label-cont .json-msg {
+    display: none;
+    border-radius: 5px;
+    padding: 2px 8px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+form .input-cont .label-cont .json-msg.error{
+    display: inline;
+    background: #ffc9c9;
+    color: red;    
+}
+form .input-cont .label-cont .json-msg.valid{
+    display: inline;
+    background: lightgreen;
+    color: green;    
+}
+form .input-cont .json-file-link{
+    align-self: flex-end;
+    display: block;
+    padding: 3px 7px;
+    font-size: 14px;
+    margin-bottom: 5px;
+    text-decoration: underline;
+    border-radius: 5px;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.toast{
+    padding: 15px 20px;
+    background: white;
+    min-width: 300px;
+    position: fixed;
+    overflow: hidden;
+    left: 50%; top:50px;
+    transform: translateX(-50%);
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 30px;
+    border-radius: 5px;
+    box-shadow: -5px 5px 10px 0 rgb(236, 236, 236);
+    animation: 3s toastAnimation forwards;
+}
+.toast::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 5px;
+    width: 100%;
+    animation: 3s toastProgressAnimation normal;
+}
+.toast p{
+    color: white;
+    font-size: 15px;
+    margin: 0;
+    font-weight: 500;
+}
+.toast .close-toast{
+    line-height: 0;
+    font-size: 15px;
+    font-weight: 900;
+    color: white;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+.toast.success{
+    background: rgb(0, 140, 84);
+}
+.toast.success::after{
+    background: rgb(0, 67, 40);
+}
+.toast.fail{
+    background: rgb(236, 58, 58);
+}
+.toast.fail::after{
+    background: rgb(148, 0, 0);
+}
+@keyframes toastAnimation {
+    0%, 100%{
+        transform: translate(-50%,-100px);
+        opacity: 0;
+    }
+    5%,95%{
+        transform: translate(-50%,0px);
+        opacity: 1;
+    }
+}
+@keyframes toastProgressAnimation {
+    from{
+        width: 0;
+    }
+    to{
+        width: 100%;
+    }
+}
+
+.info-message-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #dee3f2;
+    border-radius: 4px;
+    background-color: #aedbff;
+    margin-bottom: 12px;
+    padding: 8px;
+}
+
+.info-svg {
+    display: flex;align-items: center;
+}
+
+.info-svg svg{
+    width: 20px;
+    height: 20px;
+}
+
+.info-message {
+    font-size: 14px;
+    font-weight: 500;
+}

@@ -1,0 +1,233 @@
+.monetization-section{
+    padding: 90px 0;
+    background: #ECF9FF;
+}
+.monetization-section .container{
+    position: relative;
+}
+.monetization-section .heading{
+    margin-bottom: 44px;
+    text-align: center;
+}
+.monetization-section .heading span{
+    font-size: 42px;
+    font-weight: 700;
+}
+.monetization-section .sub-heading{
+    font-size: 24px;
+    line-height: 30px;
+    text-align: center;
+    margin-bottom: 32px;
+    color: #3E3E3E;
+}
+
+
+.monetization-section .wrap:nth-child(1){
+    position: relative;
+    margin-right: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 460px;
+    padding: 0 53px;
+}
+.monetization-section .wrap:nth-child(1)::after{
+    content: '';
+    width: 1px;
+    height: 100%;
+    position: absolute;
+    right: -91px;
+    top: 0;
+    background: #CDE5FA;
+}
+.monetization-section .wrap:nth-child(2){
+    margin-left: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 460px;
+    padding: 0 20px;
+}
+/* .monetization-section .left-wrap{
+    position: relative;
+    margin-right: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 460px;
+    padding: 0 53px;
+} */
+/* .monetization-section .left-wrap::after{
+    content: '';
+    width: 1px;
+    height: 100%;
+    position: absolute;
+    right: -91px;
+    top: 0;
+    background: #CDE5FA;
+} */
+/* .monetization-section .right-wrap{
+    margin-left: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 460px;
+    padding: 0 20px;
+} */
+.monetization-section .list-wrap{
+    /* gap: 44px; */
+    gap: 37px;
+}
+.monetization-section li{
+    /* width: 33%; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* padding: 0 7px; */
+    position: relative;
+    max-width: 93px;
+    width: 100%;
+}
+.monetization-section li .icon{
+    width: 56px;
+    height: 56px;
+    margin-bottom: 8px;
+}
+.monetization-section li .name{
+    color: #0069B1;
+    font-size: 22px;
+    font-weight: 500;
+}
+.monetization-section li .note{
+    color: #0069B1;
+    font-size: 14px;
+    position: absolute;
+    bottom: -20px;
+}
+.monetization-section .icon-1{
+    position: absolute;
+    left: 61px;
+    top: 25px;
+    animation: moveLeftRight1 2.5s linear infinite;
+}
+@keyframes moveLeftRight1 {
+	0%, 100% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(-6px);
+    }
+}
+.monetization-section .icon-2{
+    position: absolute;
+    top: 0;
+    right: 29px;
+    animation: moveLeftRight2 2.5s linear infinite;
+}
+.monetization-section .icon-2 .icon-wrap:nth-child(2){
+    justify-content: flex-end;
+}
+@keyframes moveLeftRight2 {
+	0%, 100% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(6px);
+    }
+}
+.monetization-section .icon span{
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #CDE5FA;
+}
+.monetization-section .icon, .monetization-section .icon-wrap{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    width: 66px;
+}
+
+@media screen and (max-width: 1106px) {
+    .monetization-section .wrap:nth-child(1){
+        margin-right: 0;
+        max-width: 525px;
+        padding: 0 30px;
+    }
+    .monetization-section .wrap:nth-child(1)::after{
+        right: 0;
+    }
+    .monetization-section .wrap:nth-child(2){
+        margin-left: 0;
+        max-width: 525px;
+        padding: 0 30px;
+    }
+    .monetization-section .icon-1{
+        left: 20px;
+        top: 60px;
+    }
+    .monetization-section .icon-2{
+        top: -20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .monetization-section{
+        padding: 56px 0;
+    }
+    .monetization-section .heading{
+        text-align: left;
+    }
+    .monetization-section .heading span{
+        font-size: 28px;
+        line-height: 38px;
+    }
+    .monetization-section .wrapper{
+        flex-direction: column;
+    }
+    .monetization-section .wrap:nth-child(1){
+        padding: 0 0 32px 0;
+        margin: 0;
+        max-width: 100%;
+        align-items: flex-start;
+    }
+    .monetization-section .wrap:nth-child(1)::after{
+        width: 100%;
+        height: 1px;
+        right: 0;
+        top: auto;
+        bottom: 0;
+    }
+    .monetization-section .wrap:nth-child(2){
+        padding: 32px 0 0 0;
+        margin: 0;
+        max-width: 100%;
+        align-items: flex-start;
+    }
+    .monetization-section .list-wrap{
+        gap: 32px;
+        justify-content: flex-start;
+        width: 100%;
+    }
+    .monetization-section .sub-heading{
+        text-align: left;
+        margin-bottom: 24px;
+        font-size: 22px;
+        line-height: normal;
+    }
+    .monetization-section .icon-1{
+        display: none;
+    }
+    .monetization-section .icon-2{
+        top: -20px;
+        right: 19px;
+    }
+    .monetization-section .icon, .monetization-section .icon-wrap{
+        gap: 5px;
+        width: 56px;
+    }
+    .monetization-section .icon span{
+        width: 5px;
+        height: 5px;
+    }
+}

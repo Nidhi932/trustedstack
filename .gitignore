@@ -1,0 +1,66 @@
+# Ignore everything in the root except the "wp-content" directory.
+/*
+!.gitignore
+!.gitlab-ci.yml
+!wp-content/
+!robots.txt
+!sitemap.xml
+!.pagely
+
+# Development environments
+.lando.yml
+.idea/
+
+# Databases
+*.sql
+*.sql.gz
+*.sqlite
+
+# Logs
+*.log
+
+# Build files
+node_modules/
+
+# Compressed files
+*.zip
+*.tar
+*.gz
+*.rar
+
+# OS files
+.DS_Store
+
+
+# Ignore everything in the "wp-content" directory, except the "plugins"
+# and "themes" and "mu-plugins" directories.
+wp-content/*
+!sonar-project.properties
+!wp-content/plugins/
+!wp-content/themes/
+!wp-content/mu-plugins/
+
+# Ignore everything in the "plugins" directory, except the plugins you want
+wp-content/plugins/*
+!wp-content/plugins/custom-rsvp-plugin
+!wp-content/plugins/acf-pro-master
+!wp-content/plugins/wordpress-seo
+!wp-content/plugins/wp-log-site-health-in-gsheets
+!wp-content/plugins/json-files-editor
+!wp-content/plugins/advanced-custom-fields-pro
+
+# Ignore everything in the "themes" directory, except the themes you want
+wp-content/themes/*
+!wp-content/themes/trustedstack/
+
+.env.ini
+.google.client.json
+
+# Ignore everything in the "mu-plugins" directory, except the mu-plugins you want
+wp-content/mu-plugins/*
+!wp-content/mu-plugins/argus.php
+!wp-content/mu-plugins/argus/
+
+
+.env.ini
+.google.client.json

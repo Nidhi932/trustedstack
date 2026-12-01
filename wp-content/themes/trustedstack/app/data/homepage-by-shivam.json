@@ -1,0 +1,100 @@
+{
+  "sections": ["banner", "about", "partners", "testimonials", "contact", "footer"],
+  "banner": {
+    "heading": "your gateway to unparalleled success in online advertising",
+    "subtext": "Join us on this transformative journey and elevate your brand to new heights.",
+    "cta": {
+      "label": "Read More",
+      "href": "#hbs-about",
+      "title": "TrustedStack - Read More"
+    },
+    "image": "assets/images/homepage-by-shivam/banner-hero.png",
+    "image_alt": "3D data visualization illustration"
+  },
+  "about": {
+    "eyebrow": "ABOUT US",
+    "heading": "The Most Innovative Independent Supply-Side Platform",
+    "body": "You deserve a better ad selling and buying experience. Demand addressability, transparency, and sustainability. Demand more.",
+    "cta": {
+      "label": "Read More",
+      "href": "/about-trustedstack",
+      "title": "About TrustedStack"
+    },
+    "image": "assets/images/homepage-by-shivam/about-dashboard.png",
+    "image_overlay": "assets/images/homepage-by-shivam/about-overlay.png"
+  },
+  "partners": {
+    "eyebrow": "Partners & Publishers",
+    "heading": "Our valuable partner’s & publisher’s",
+    "body": "We’re big, but we’re not the biggest. That’s intentional. We set elevated standards for our publisher, advertiser, and data partners so we can deliver the highest quality inventory, demand, and targeting solutions.",
+    "cta": {
+      "label": "Read More",
+      "href": "#hbs-contact",
+      "title": "Contact TrustedStack"
+    },
+    "logos": [
+      { "src": "assets/images/iab-logo.png", "alt": "Partner logo" },
+      { "src": "assets/images/pixalate-logo.png", "alt": "Partner logo" },
+      { "src": "assets/images/iab-logo.png", "alt": "Partner logo" },
+      { "src": "assets/images/pixalate-logo.png", "alt": "Partner logo" },
+      { "src": "assets/images/iab-logo.png", "alt": "Partner logo" },
+      { "src": "assets/images/pixalate-logo.png", "alt": "Partner logo" },
+      { "src": "assets/images/iab-logo.png", "alt": "Partner logo" },
+      { "src": "assets/images/pixalate-logo.png", "alt": "Partner logo" },
+      { "src": "assets/images/iab-logo.png", "alt": "Partner logo" },
+      { "src": "assets/images/pixalate-logo.png", "alt": "Partner logo" },
+      { "src": "assets/images/iab-logo.png", "alt": "Partner logo" }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "testimonials",
+    "heading": "what other’s have to say about us",
+    "items": [
+      {
+        "quote": "Trusted Stack transformed our jumbled online ads into targeted campaigns. Sales are up, and our advertising is streamlined. They're a true partner!",
+        "name": "Sarah Jones",
+        "role": "CEO",
+        "avatar": ""
+      },
+      {
+        "quote": "Trusted Stack's creative programmatic solutions and transparent reporting help us elevate our clients' ad campaigns. A trusted partner!",
+        "name": "Jacob Miller",
+        "role": "Agency Lead",
+        "avatar": ""
+      },
+      {
+        "quote": "Trusted Stack's programmatic targeting reached the right decision-makers in the B2B space. We exceeded our goals with their data-driven approach.",
+        "name": "David Lee",
+        "role": "Marketing Director",
+        "avatar": ""
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "GET IN TOUCH",
+    "heading": "Reach out for a quote or any queries",
+    "form_title": "Schedule a call with us!",
+    "form_id": "1",
+    "use_plugin_form": false,
+    "address": "Coral Gables, Florida 33134",
+    "phone": "+1-4154494704",
+    "email": "info@trustedstacks.com"
+  },
+  "footer": {
+    "copyright": "Copyright © 2024. TrustedStack",
+    "columns": [
+      [
+        { "label": "Trusted Stack", "href": "/" },
+        { "label": "About TrustedStack", "href": "/about-trustedstack" },
+        { "label": "Terms of Service", "href": "/terms-of-service" },
+        { "label": "Inventory Policy", "href": "/inventorypolicies" }
+      ],
+      [
+        { "label": "Privacy Policy", "href": "/privacy-policy" },
+        { "label": "Preferences", "href": "/preferences" },
+        { "label": "Ad Quality Policy", "href": "/ad-quality-policy" },
+        { "label": "Opt Out", "href": "/optout" }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+/*nav-Tabs*/
+a{cursor: pointer;}
+.inline{display: inline-block;}
+.d-flex{display: flex; align-items: center;}
+.d-none{display: none !important;}
+.align-center{align-items: center;}
+.justify-between{justify-content: space-between;}
+.w-100{width: 100%;}
+.popup-tag-output{margin: 0 0 10px; width: 100%; box-sizing: border-box; }
+.nav-tabs {width: 98%; margin: 20px 0 auto 0; height: 100%; box-sizing: border-box; background: #fff; }
+.nav-tabs .tab-inputs {display: none; }
+.nav-tabs .labels {display: inline-block; padding: 15px 10px; margin: 0px -2px; border-bottom: 4px solid #fff; text-align: center; background: #fff; }
+.nav-tabs .labels a{text-decoration: none; }
+.nav-tabs .labels:hover {cursor: pointer; }
+.nav-tabs .tab-inputs:checked + .labels {border: 0px solid #616161; border-width: 0px 0px 4px 0px; background: #fff; }
+.nav-tabs #tab1:checked ~ .content #content1,
+.nav-tabs #tab2:checked ~ .content #content2,
+.nav-tabs #tab3:checked ~ .content #content3,
+.nav-tabs #tab4:checked ~ .content #content4 {display: block; padding: 20px 0; display: block; }
+.nav-tabs .content > div {display: none; padding: 20px; text-align: left; margin: 0 -2px; overflow: auto; background: #f1f1f1;}
+.table{border-collapse: collapse; width: 100%; margin: 20px 0; }
+.table td, .table th {border: 1px solid #444; padding: 8px; text-align: center; }
+.table th {padding-top: 12px; padding-bottom: 12px; background-color: #4CAF50; background-color: #DDD; color: #111; }
+.signup-plugin .regular-text{width: 100%; }
+.signup-plugin input[type=checkbox]{    max-width: 16px; }
+.head{display: flex; justify-content: space-between; align-items: center; }
+.text-center{text-align: center; }
+.relative{position: relative; }
+.btn-right{float: right; margin-bottom: 20px; }
+.wp-core-ui .button,.wp-core-ui .button-secondary{margin-left: 6px;margin-right: 6px;}
+/*popup*/
+.overlay {position: fixed; top: 0; bottom: 0; left: 0; right: 0; background: rgba(0, 0, 0, 0.7); transition: opacity 500ms; visibility: hidden; opacity: 0; display: none; }
+.overlay:target {visibility: visible; opacity: 1; display: block; }
+.popup {margin: 40px auto; padding: 20px; background: #fff; border-radius: 5px; width: 50%; position: relative; transition: all 5s ease-in-out; }
+.popup h2 {margin-top: 0; color: #333; font-family: Tahoma, Arial, sans-serif; }
+.popup .close {position: absolute; top: 0; right: 20px; transition: all 200ms; font-size: 30px; font-weight: bold; text-decoration: none; color: #333; line-height: 0.5; }
+.popup .close:hover {color: #06D85F; }
+.popup .popup-content {max-height: 30%; overflow: auto; }
+.popup .popup-content{margin-right: 10px; }
+.popup .popup-fields{width: 70%; margin:0 10px; }
+.popup input[type=checkbox]{width: auto; margin-right: auto; margin-left: 10px; }
+.popup .wrapper{margin-bottom: 20px; }
+.popup label{min-width: 30%; }
+.mail-includes {background: #ddd; line-height: 2.5; }
+.mail-shortchodes{text-decoration: none; color: #111; margin: 0 10px; }
+.table-wrap{max-height: 300px; overflow-y: auto; }
+.signup-plugin .description {font-weight: normal; width: 90%; margin-top: 8px; }
+.signup-plugin .form-table{border: 1px solid #ddd; margin-top: 0; border: 1px solid #ccd0d4; box-shadow: 0 1px 1px rgba(0,0,0,.04); margin-bottom: 30px; }
+.signup-plugin .form-table td{background: #fff; }
+.signup-plugin .form-table th{padding: 20px 10px 20px; background: #F9F9F9; }
+.signup-plugin .form-table tr{border-bottom: 1px solid #ddd; }
+form > h2 {background: #fff; padding: 20px 10px; margin-bottom: 0; border: 1px solid #ccd0d4; border-bottom: 0; }
+.signup-plugin .button.shotcode{text-transform: lowercase; margin: 4px 6px;}
+.wp-core-ui .button.link-btn,
+.wp-core-ui .button.link-btn:hover{line-height: 1; border: 0; background: transparent; min-height: 20px; padding: 0; }
+.accordion .tab {width: 100%; overflow: hidden; }
+.accordion .tab-label {display: -webkit-box; display: flex; -webkit-box-pack: justify; justify-content: space-between; padding: 1em; cursor: pointer; background: #fff; font-size: 14px; padding: 8px 12px; margin: 0; line-height: 1.4; border-bottom: 1px solid #ccd0d4; }
+.accordion .tab-label::after {content: "\276F"; width: 1em; height: 1em; text-align: center; -webkit-transition: all .35s; transition: all .35s; }
+.accordion .tab-content {max-height: 0; padding: 0 1em; color: #2c3e50; background: white; -webkit-transition: all .35s; transition: all .35s; display: none; }
+.accordion .tab-close {display: -webkit-box; display: flex; -webkit-box-pack: end; justify-content: flex-end; padding: 1em; font-size: 0.75em; background: #2c3e50; cursor: pointer; }
+.accordion .tab-close:hover {background: #1a252f; }
+.accordion .accordion-input{display: none; }
+.accordion input:checked + .tab-label::after {-webkit-transform: rotate(90deg); transform: rotate(90deg); }
+.accordion input:checked ~ .tab-content {max-height: 100%; padding: 1em; display: block; }
+.table .email{margin-bottom: 30px; }
+.text-right {text-align: right; margin-right: 1em; }
+.mb-10 .form-table{margin-bottom: 10px; }
+.signup-plugin .accordion .tab{margin-bottom: 1rem; }
+.mail2 {display: none; }
+.shortcode input[type="text"] {width: 100%; border: none; }

@@ -1,0 +1,17 @@
+{
+    "name": "disha.m/custom-rsvp-plugin",
+    "type": "project",
+    "authors": [
+        {
+            "name": "disha mehta",
+            "email": "disha.m@media.net"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {"IncRsvp\\": "./Inc"},
+        "classmap": [
+	        "Inc/Init.php"
+	    ]
+	}
+}

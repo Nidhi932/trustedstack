@@ -1,0 +1,134 @@
+.hbs-testimonials {
+  position: relative;
+  padding: 56px 0 80px;
+  background: var(--hbs-navy);
+  overflow: hidden;
+}
+
+.hbs-testimonials__slant {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  background: linear-gradient(180deg, #fff 0%, transparent 100%);
+  opacity: 0.08;
+}
+
+.hbs-testimonials__header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.hbs-testimonials__heading {
+  margin: 0;
+  color: var(--hbs-white);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  text-transform: capitalize;
+}
+
+.hbs-testimonials__carousel {
+  max-width: 720px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.hbs-testimonials__track {
+  position: relative;
+  min-height: 260px;
+}
+
+.hbs-testimonials__slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: translateX(24px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 32px;
+  pointer-events: none;
+}
+
+.hbs-testimonials__slide.is-active {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+  position: relative;
+}
+
+.hbs-testimonials__quote-mark {
+  position: absolute;
+  right: 32px;
+  bottom: 24px;
+  font-size: 64px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.15);
+  font-family: Georgia, serif;
+}
+
+.hbs-testimonials__quote {
+  margin: 0 0 48px;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 18px;
+  line-height: 1.55;
+  font-style: normal;
+}
+
+.hbs-testimonials__author {
+  gap: 12px;
+}
+
+.hbs-testimonials__avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2248d0, #00ffff);
+  flex-shrink: 0;
+}
+
+.hbs-testimonials__avatar--img {
+  object-fit: cover;
+  background: none;
+}
+
+.hbs-testimonials__name {
+  display: block;
+  color: var(--hbs-white);
+  font-size: 16px;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.hbs-testimonials__role {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+}
+
+.hbs-testimonials__dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.hbs-testimonials__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.35);
+  cursor: pointer;
+}
+
+.hbs-testimonials__dot.is-active {
+  background: var(--hbs-cyan);
+  width: 24px;
+  border-radius: 4px;
+}

@@ -1,0 +1,1 @@
+.heading-animate{opacity:0;overflow:hidden}.heading-animate span{will-change:transform;transform:translate(0)}.heading-animate.active{opacity:1}.heading-animate.active span{animation:.5s cubic-bezier(.77,0,.175,1) reveal;display:inline-block}@keyframes reveal{0%{transform:translateY(100%)}to{transform:translate(0)}}@media screen and (width<=768px){.heading-animate{opacity:1}}

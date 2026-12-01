@@ -1,0 +1,36 @@
+{
+  "name": "wp-log-site-health-in-gsheets/wp-log-site-health-in-gsheets",
+  "keywords": [
+    "wordpress"
+  ],
+  "type": "wordpress-plugin",
+  "license": "MIT",
+  "require": {
+    "marketplace/logger": "dev-main",
+    "google/apiclient": "^2.15"
+  },
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "git@glpe.media.net:pesites/composer-packages/marketplace-logger.git"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "WPLogSiteHealthInGSheets\\": [
+        "classes"
+      ],
+      "WPLogSiteHealthInGSheetsLibs\\": [
+        "libs"
+      ]
+    }
+  },
+  "scripts": {
+    "pre-autoload-dump": "Google\\Task\\Composer::cleanup"
+  },
+  "extra": {
+    "google/apiclient-services": [
+      "Sheets"
+    ]
+  }
+}

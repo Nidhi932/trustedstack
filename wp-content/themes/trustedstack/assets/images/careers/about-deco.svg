@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" preserveAspectRatio="xMaxYMin slice" fill="none">
+  <g>
+    <!-- Top-right 2x2 isometric diamonds -->
+    <polygon points="1148,0 1174,26 1148,52 1122,26" fill="#5B8EF0"/>
+    <polygon points="1148,0 1174,26 1148,52" fill="#D4DFFA"/>
+    <polygon points="1122,26 1148,52 1122,78 1096,52" fill="#2F63E0"/>
+    <polygon points="1122,26 1148,52 1122,78" fill="#8EC4F8"/>
+    <polygon points="1174,26 1200,52 1174,78 1148,52" fill="#2248D0"/>
+    <polygon points="1174,26 1200,52 1174,78" fill="#A9C0F4"/>
+    <polygon points="1148,52 1174,78 1148,104 1122,78" fill="#1639B0"/>
+    <polygon points="1148,52 1174,78 1148,104" fill="#4F7DE8"/>
+  </g>
+  <polygon points="0,478 20,500 0,500" fill="#B8C8F4"/>
+</svg>

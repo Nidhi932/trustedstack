@@ -1,0 +1,29 @@
+{
+  "name": "marketplace/logger",
+  "description": "PSR/Log Compliant Implementation Using Monolog",
+  "type": "library",
+  "autoload": {
+    "psr-4": {
+      "Marketplace\\Logger\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Rahul Patel",
+      "email": "rahul.pat@media.net"
+    }
+  ],
+  "require": {
+    "php": ">=7.3",
+    "psr/log": "^1.1",
+    "monolog/monolog": "^2.7",
+    "ext-json": "*"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": false
+    }
+  }
+}

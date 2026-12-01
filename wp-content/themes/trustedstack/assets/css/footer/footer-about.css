@@ -1,0 +1,92 @@
+/* About Us footer; shared link rules remain in footer-common.css. */
+.about-footer{
+    position: relative;
+    padding: 88px 0 32px;
+    background: #2248D0;
+}
+.about-footer::before{
+    content: '';
+    position: absolute;
+    top: -1px;
+    right: 0;
+    left: 0;
+    height: 52px;
+    background: #F2F6F9;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 32%);
+    pointer-events: none;
+}
+.about-footer .footer-content-wrapper{
+    gap: 40px;
+    margin-bottom: 32px;
+}
+.about-footer .logo{
+    margin-bottom: 24px;
+}
+.about-footer .logo svg{
+    display: block;
+    width: 234px;
+    height: auto;
+}
+.about-footer .text-supporting-members{
+    display: none;
+}
+.about-footer .supporting-members-wrap{
+    gap: 24px;
+}
+.about-footer .logos-wrapper .iab-logo{
+    width: 116px;
+    height: auto;
+}
+.about-footer .nai-logo{
+    width: 136px;
+    max-width: 46%;
+    height: auto;
+}
+.about-footer .footer-links li{
+    margin-bottom: 10px;
+}
+.about-footer .footer-links li a{
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    color: #F5F5F5;
+    text-transform: capitalize;
+}
+.about-footer .copy-right-text{
+    border-top: 0;
+    padding-top: 0;
+    text-align: left;
+}
+.about-footer .copy-right-text, .about-footer .copy-right-text a{
+    font-family: Inter, 'DM Sans', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #fff;
+}
+.about-footer a:focus-visible{
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+}
+@media only screen and (max-width: 768px){
+    .about-footer{
+        padding: 72px 0 32px;
+    }
+    .about-footer .footer-content-wrapper{
+        gap: 0;
+    }
+    .about-footer .left-wrap{
+        max-width: 100%;
+    }
+    .about-footer .link-wrap{
+        gap: 32px;
+    }
+    .about-footer .footer-links{
+        flex: 1;
+        min-width: 0;
+    }
+    .custom-cmp .about-footer .footer-links:nth-child(1){
+        padding-right: 24px;
+    }
+}

@@ -1,0 +1,1 @@
+(()=>{function n(r){const a=new IntersectionObserver(e=>{e.forEach(t=>{t.intersectionRatio>0&&window.innerWidth>767&&t.target.classList.add("active")})},{threshold:.5});document.querySelectorAll(`.${r}`).forEach(e=>{e&&a.observe(e)})}function i(){document.addEventListener("DOMContentLoaded",()=>{n("heading-animate"),n("circle-wrap"),n("graph-wrap")})}i()})();

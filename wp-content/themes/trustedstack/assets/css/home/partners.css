@@ -1,0 +1,186 @@
+.partners-wrap{
+    padding: 90px 0;
+    background: #FFF;
+    text-align: center;
+}
+.partners-wrap .container{
+    position: relative;
+}
+.partners-wrap .heading{
+    margin-bottom: 14px;
+}
+.partners-wrap .heading span{
+    font-size: 42px;
+    color: #010101;
+    font-weight: 700;
+    line-height: 52px;
+    letter-spacing: -1.26px;
+}
+.partners-wrap .desc{
+    font-size: 18px;
+    line-height: 28px;
+    color: #3E3E3E;
+    max-width: 700px;
+    margin: 0 auto;
+}
+.partners-wrap .icon-1{
+    position: absolute;
+    left: 39px;
+    top: 39px;
+    animation: moveLeftRight1 2.5s linear infinite;
+}
+.partners-wrap .icon-2{
+    position: absolute;
+    top: -17px;
+    right: 36px;
+    animation: moveLeftRight1 2.5s linear infinite;
+}
+.partners-wrap .icon span{
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #ECF9FF;
+}
+.partners-wrap .icon, .partners-wrap .icon-wrap{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    width: 66px;
+}
+.partners-wrap .brand-container{
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 16px;
+    position: relative;
+    overflow: hidden;
+}
+
+.partners-wrap .top-brands ul{
+    /* min-width: 2720px; */
+    animation: marquee1 30s linear infinite;
+}
+.partners-wrap .top-brands ul .item-0{
+        margin-left: 80px;
+        padding-top: 20px;
+}
+.partners-wrap .top-brands ul .item-8{
+        padding-bottom: 10px;
+}
+.partners-wrap .bottom-brands ul .item-0{
+        margin-left: 80px;
+}
+.partners-wrap .bottom-brands ul{
+    /* min-width: 2300px; */
+    animation: marquee2 30s linear infinite;
+}
+@keyframes marquee1 {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}
+@keyframes marquee2 {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+.partners-wrap .brand-container::before{
+    content: '';
+    position: absolute;
+    width: 250px;
+    height: 270px;
+    left: 0;
+    bottom: 0;
+    background: linear-gradient(87deg, #FFF 20.13%, rgba(255, 255, 255, 0.00) 97.4%);
+    z-index: 1;
+}
+.partners-wrap .brand-container::after{
+    content: '';
+    position: absolute;
+    width: 250px;
+    height: 270px;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(270deg, #FFF 20.13%, rgba(255, 255, 255, 0.00) 97.4%);
+    z-index: 1;
+}
+.partners-wrap .top-brands{
+    margin-top: 50px;
+    margin-bottom: 60px;
+}
+.partners-wrap .brands ul{
+    gap: 80px;
+}
+.partners-wrap .brands li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFF;
+    border-radius: 8px;
+}
+
+@media screen and (max-width: 899px) {
+    .partners-wrap .icon-1{
+        left: 10px;
+        top: 100px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .partners-wrap{
+        padding: 56px 0;
+        text-align: left;
+    }
+    .partners-wrap .heading{
+        margin-bottom: 16px;
+    }
+    .partners-wrap .heading span{
+        font-size: 28px;
+        line-height: 38px;
+    }
+    .partners-wrap .desc{
+        margin-left: 0;
+    }
+    .partners-wrap .brands{
+        margin-top: 0;
+    }
+    .partners-wrap .top-brands{
+        margin-top: 40px;
+        margin-bottom: 30px;
+    }
+    .partners-wrap .brand-container::before, .partners-wrap .brand-container::after{
+        display: none;
+    }
+    /* .partners-wrap .top-brands ul{
+        min-width: 1860px;
+    }
+    .partners-wrap .bottom-brands ul{
+        min-width: 1500px;
+    } */
+    .partners-wrap .brands ul{
+        gap: 40px;
+    }
+    .partners-wrap .top-brands ul .item-0{
+        margin-left: 40px;
+    }
+    .partners-wrap .bottom-brands ul .item-0{
+        margin-left: 40px;
+    }
+    .partners-wrap .icon-1{
+        display: none;
+    }
+    .partners-wrap .icon-2{
+        justify-content: flex-end;
+        top: -30px;
+        right: 25px;
+        width: 60px;
+    }
+    .partners-wrap .icon span{
+        width: 5px;
+        height: 5px;
+    }
+}

@@ -1,0 +1,110 @@
+.hbs-banner {
+  position: relative;
+  padding: 80px 0 0;
+  background: linear-gradient(132deg, #2248d0 19.85%, #0c2c9a 75.79%);
+  overflow: hidden;
+  min-height: 630px;
+}
+
+.hbs-banner__glow {
+  position: absolute;
+  top: 48px;
+  right: -200px;
+  width: 1050px;
+  height: 1050px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.12) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.hbs-banner__dots {
+  position: absolute;
+  width: 64px;
+  height: 41px;
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.35) 2px, transparent 2px);
+  background-size: 12px 12px;
+  opacity: 0.5;
+}
+
+.hbs-banner__dots--left {
+  left: 0;
+  bottom: 72px;
+}
+
+.hbs-banner__dots--right {
+  right: 24px;
+  top: 24px;
+}
+
+.hbs-banner__inner {
+  position: relative;
+  z-index: 2;
+  gap: 40px;
+  padding-bottom: 48px;
+}
+
+.hbs-banner__content {
+  max-width: 588px;
+}
+
+.hbs-banner__heading {
+  margin: 0 0 24px;
+  color: var(--hbs-white);
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  text-transform: capitalize;
+}
+
+.hbs-banner__subtext-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--hbs-radius-md);
+  padding: 14px 24px;
+  margin-bottom: 32px;
+  max-width: 588px;
+}
+
+.hbs-banner__subtext {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.hbs-banner__media img {
+  display: block;
+  max-width: 366px;
+  width: 100%;
+  height: auto;
+}
+
+.hbs-banner__strip {
+  position: relative;
+  z-index: 2;
+  padding: 0 var(--hbs-gutter);
+  margin-top: 8px;
+}
+
+.hbs-banner__strip-inner {
+  height: 58px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 1024px) {
+  .hbs-banner__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hbs-banner__heading {
+    font-size: 40px;
+  }
+
+  .hbs-banner__strip {
+    padding: 0 24px;
+  }
+}
